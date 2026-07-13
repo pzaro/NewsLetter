@@ -62,7 +62,7 @@ if st.button("🚀 Δημιουργία Newsletter", type="primary"):
                 genai.configure(api_key=api_key)
                 
                 # Χρήση της έκδοσης -latest για αποφυγή του σφάλματος 404
-                model = genai.GenerativeModel('gemini-1.5-pro-latest')
+                model = genai.GenerativeModel('gemini-pro')
                 
                 topics_str = ", ".join(selected_topics)
                 
